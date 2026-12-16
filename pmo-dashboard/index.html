@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة PMO التجريبية | حسن باطهف</title>
+<meta name="description" content="لوحة تجريبية لحوكمة محفظة مشاريع ببيانات افتراضية من إعداد حسن باطهف">
+<style>
+:root{--bg:#f4f7f6;--surface:#fff;--ink:#17312d;--muted:#687b77;--line:#dce6e3;--green:#14805e;--green2:#dff3eb;--amber:#b7791f;--amber2:#fff1d6;--red:#c2413a;--red2:#fde8e6;--teal:#0f766e;--navy:#123c3a;--shadow:0 12px 32px rgba(18,60,58,.08)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1240px;margin:auto;padding:28px 20px 44px}
+.hero{background:linear-gradient(135deg,#0d3835,#14766b);color:#fff;border-radius:24px;padding:30px;box-shadow:var(--shadow);display:flex;justify-content:space-between;gap:24px;align-items:flex-end}
+.eyebrow{font-size:13px;letter-spacing:.04em;opacity:.82}.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.15;margin:8px 0}.hero p{max-width:760px;line-height:1.8;color:#e5f4f1;margin:0}
+.badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:10px 14px;border-radius:999px;white-space:nowrap;font-weight:700}
+.notice{margin:18px 0;background:#fff8e6;border:1px solid #f0d48a;border-radius:14px;padding:13px 16px;line-height:1.7}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0}.controls label{font-weight:700}
+select,input{font:inherit;border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 12px;color:var(--ink)}
+.grid{display:grid;gap:16px}.kpis{grid-template-columns:repeat(4,1fr)}.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 6px 20px rgba(18,60,58,.04)}
+.kpi .label{color:var(--muted);font-size:14px}.kpi .value{font-size:38px;font-weight:800;margin:8px 0 4px}.kpi .sub{color:var(--muted);line-height:1.6}
+.two{grid-template-columns:1.35fr .85fr;margin-top:16px}.three{grid-template-columns:repeat(3,1fr);margin-top:16px}
+h2{margin:0 0 16px;font-size:22px}h3{margin:0 0 10px}.muted{color:var(--muted);line-height:1.7}
+.bar-row{display:grid;grid-template-columns:130px 1fr 48px;gap:12px;align-items:center;margin:13px 0}.track{height:12px;background:#e8efed;border-radius:99px;overflow:hidden}.fill{height:100%;border-radius:99px;background:var(--teal)}
+.fill.amber{background:#d99a2b}.fill.red{background:#d45a52}.fill.green{background:#1b9a70}
+.donut{width:190px;height:190px;border-radius:50%;margin:8px auto;background:conic-gradient(var(--green) 0 50%,#e3a63a 50% 83%,#d45a52 83% 100%);display:grid;place-items:center}
+.donut>div{width:118px;height:118px;background:#fff;border-radius:50%;display:grid;place-items:center;text-align:center;font-weight:800;line-height:1.4}
+.legend{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;color:var(--muted)}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-left:5px}
+table{width:100%;border-collapse:collapse;min-width:760px}th,td{padding:13px 10px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}th{color:var(--muted);font-size:13px}.table-wrap{overflow-x:auto}
+.pill{display:inline-block;padding:5px 10px;border-radius:999px;font-size:13px;font-weight:700}.green{background:var(--green2);color:var(--green)}.amber{background:var(--amber2);color:var(--amber)}.red{background:var(--red2);color:var(--red)}
+.progress{height:8px;background:#e8efed;border-radius:99px;overflow:hidden;min-width:110px}.progress i{display:block;height:100%;background:var(--teal)}
+.list{list-style:none;padding:0;margin:0}.list li{padding:13px 0;border-bottom:1px solid var(--line);line-height:1.7}.list li:last-child{border:0}.list b{display:block}
+footer{margin-top:22px;color:var(--muted);line-height:1.8;text-align:center}
+@media(max-width:900px){.kpis,.two,.three{grid-template-columns:1fr 1fr}.hero{align-items:flex-start;flex-direction:column}}
+@media(max-width:620px){.wrap{padding:14px 12px 32px}.hero{padding:22px}.kpis,.two,.three{grid-template-columns:1fr}.bar-row{grid-template-columns:105px 1fr 42px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<section class="hero">
+<div><div class="eyebrow">Hasan Batahf · PMP® · PMO Portfolio</div><h1>لوحة حوكمة محفظة المشاريع</h1><p>نموذج تنفيذي لمتابعة صحة المشاريع، مؤشرات الأداء، المخاطر، القرارات، والمنافع في محفظة افتراضية لبرامج اجتماعية وتنموية.</p></div>
+<div class="badge">بيانات افتراضية للعرض</div>
+</section>
+<div class="notice"><strong>تنبيه:</strong> جميع المشاريع والأرقام في هذه الصفحة افتراضية ومصممة لعرض منهجية الحوكمة والتقارير، وليست بيانات جهة أو عميل حقيقي.</div>
+
+<div class="controls">
+<label for="sector">القطاع</label>
+<select id="sector"><option value="all">كل القطاعات</option><option>التنمية الاجتماعية</option><option>القطاع غير الربحي</option><option>تطوير القوى العاملة</option><option>الصحة والتطوع</option><option>التحول المؤسسي</option></select>
+<label for="health">الحالة</label>
+<select id="health"><option value="all">كل الحالات</option><option value="green">على المسار</option><option value="amber">يحتاج انتباه</option><option value="red">متعثر</option></select>
+<input id="search" type="search" placeholder="ابحث عن مشروع أو مالك">
+</div>
+
+<section class="grid kpis">
+<article class="card kpi"><div class="label">مشاريع المحفظة</div><div class="value" id="kpiProjects">12</div><div class="sub">مشروعًا وبرنامجًا نشطًا</div></article>
+<article class="card kpi"><div class="label">متوسط الإنجاز</div><div class="value" id="kpiProgress">68%</div><div class="sub">مقابل 64% مخططًا حتى تاريخه</div></article>
+<article class="card kpi"><div class="label">قرارات تنتظر الاعتماد</div><div class="value">5</div><div class="sub">قراران منها يتجاوزان موعد الحسم</div></article>
+<article class="card kpi"><div class="label">مخاطر عالية</div><div class="value">4</div><div class="sub">من أصل 23 خطرًا وقضية نشطة</div></article>
+</section>
+
+<section class="grid two">
+<article class="card"><h2>أداء المحفظة حسب البعد</h2><div id="dimensions"></div><p class="muted">النتيجة مركبة من الالتزام بالنطاق والجدول والتكلفة والجودة وتحقيق المنافع، ولا تعتمد على نسبة الإنجاز وحدها.</p></article>
+<article class="card"><h2>صحة المشاريع</h2><div class="donut"><div>12<br>مشروعًا</div></div><div class="legend"><span><i class="dot" style="background:var(--green)"></i>على المسار 6</span><span><i class="dot" style="background:#e3a63a"></i>انتباه 4</span><span><i class="dot" style="background:#d45a52"></i>متعثر 2</span></div></article>
+</section>
+
+<section class="card" style="margin-top:16px"><h2>مشاريع المحفظة</h2><div class="table-wrap"><table><thead><tr><th>المشروع</th><th>القطاع</th><th>المالك</th><th>الحالة</th><th>الإنجاز</th><th>الموعد المستهدف</th><th>أهم مؤشر</th></tr></thead><tbody id="projects"></tbody></table></div><p class="muted" id="count"></p></section>
+
+<section class="grid three">
+<article class="card"><h2>قرارات مطلوبة</h2><ul class="list">
+<li><b>اعتماد نموذج تشغيل وحدات الاستثمار الاجتماعي</b>يحتاج قرار لجنة التوجيه قبل نهاية الشهر.</li>
+<li><b>توسيع مسارات التوظيف لبرنامج التأهيل</b>الخيار الموصى به إضافة شريكين من القطاع الخاص.</li>
+<li><b>اعتماد مؤشرات أثر الأسر المنتجة</b>بانتظار مراجعة تعريفات خط الأساس.</li></ul></article>
+<article class="card"><h2>أعلى المخاطر والقضايا</h2><ul class="list">
+<li><b>تأخر اعتماد الشركاء</b><span class="pill red">عالي</span> قد يؤثر في موعد الإطلاق.</li>
+<li><b>انخفاض إكمال المستفيدين للتدريب</b><span class="pill amber">متوسط</span> تتم متابعة أسباب التسرب أسبوعيًا.</li>
+<li><b>جودة بيانات خط الأساس</b><span class="pill amber">متوسط</span> مراجعة عينة قبل التقرير الربع سنوي.</li></ul></article>
+<article class="card"><h2>منافع ومؤشرات أثر</h2><ul class="list">
+<li><b>18,450 مستفيدًا</b>وصلوا إلى الخدمات في النموذج الافتراضي.</li>
+<li><b>74%</b>نسبة إكمال البرامج التدريبية.</li>
+<li><b>312 منشأة صغيرة</b>أكملت تقييم الجاهزية للأعمال.</li>
+<li><b>4.6 من 5</b>رضا المستفيدين والشركاء.</li></ul></article>
+</section>
+
+<footer>أعدّها حسن باطهف كعينة عمل مهنية في حوكمة PMO وإدارة المحافظ والبرامج.<br><a href="../">الملف المهني</a> · <a href="../case-studies/">دراسات الحالة</a> · <a href="../pmo-templates/">قوالب PMO</a></footer>
+</main>
+<script>
+const projects=[
+{name:'تجسير الأسر المنتجة',sector:'التنمية الاجتماعية',owner:'مدير برنامج',health:'green',progress:72,date:'يونيو 2027',kpi:'1,200 أسرة مستهدفة'},
+{name:'وحدات الاستثمار الاجتماعي',sector:'القطاع غير الربحي',owner:'مدير مشروع',health:'amber',progress:58,date:'مارس 2027',kpi:'5 وحدات مستهدفة'},
+{name:'التأهيل المهني والتوظيف',sector:'تطوير القوى العاملة',owner:'مدير برنامج',health:'green',progress:81,date:'أبريل 2027',kpi:'5,000 مستفيد مستهدف'},
+{name:'تحفيز التطوع الصحي',sector:'الصحة والتطوع',owner:'مدير مشروع',health:'green',progress:88,date:'فبراير 2027',kpi:'رضا المتطوعين 4.7/5'},
+{name:'منصة التسجيل الموحدة',sector:'التحول المؤسسي',owner:'قائد منتج',health:'amber',progress:63,date:'مايو 2027',kpi:'30 ألف مستخدم'},
+{name:'قياس عائد التدريب',sector:'التحول المؤسسي',owner:'محلل أداء',health:'green',progress:76,date:'يناير 2027',kpi:'12 مؤشر عائد'},
+{name:'استدامة الجمعيات الناشئة',sector:'القطاع غير الربحي',owner:'مستشار حوكمة',health:'red',progress:34,date:'أغسطس 2027',kpi:'20 جمعية مستهدفة'},
+{name:'مسارات العمل الحر',sector:'تطوير القوى العاملة',owner:'مدير مشروع',health:'amber',progress:55,date:'يوليو 2027',kpi:'900 ممارس مستهدف'},
+{name:'جودة تجربة المستفيد',sector:'التنمية الاجتماعية',owner:'قائد تجربة',health:'green',progress:69,date:'مارس 2027',kpi:'رضا 92%'},
+{name:'حوكمة الشراكات الصحية',sector:'الصحة والتطوع',owner:'مدير شراكات',health:'red',progress:41,date:'سبتمبر 2027',kpi:'15 شراكة مستهدفة'},
+{name:'أكاديمية قيادات القطاع غير الربحي',sector:'القطاع غير الربحي',owner:'مدير برنامج',health:'green',progress:79,date:'أبريل 2027',kpi:'120 قائدًا مستهدفًا'},
+{name:'لوحة مؤشرات الأثر',sector:'التحول المؤسسي',owner:'قائد بيانات',health:'amber',progress:61,date:'فبراير 2027',kpi:'28 مؤشرًا موحدًا'}];
+const labels={green:'على المسار',amber:'يحتاج انتباه',red:'متعثر'};
+const dims=[['النطاق',84,'green'],['الجدول الزمني',71,'amber'],['التكلفة',88,'green'],['الجودة',79,'green'],['المنافع والأثر',74,'amber'],['أصحاب المصلحة',82,'green']];
+document.getElementById('dimensions').innerHTML=dims.map(d=>`<div class="bar-row"><span>${d[0]}</span><div class="track"><div class="fill ${d[2]}" style="width:${d[1]}%"></div></div><strong>${d[1]}%</strong></div>`).join('');
+const sector=document.getElementById('sector'),health=document.getElementById('health'),search=document.getElementById('search');
+function render(){
+ const rows=projects.filter(p=>(sector.value==='all'||p.sector===sector.value)&&(health.value==='all'||p.health===health.value)&&(p.name.includes(search.value.trim())||p.owner.includes(search.value.trim())));
+ document.getElementById('projects').innerHTML=rows.map(p=>`<tr><td><strong>${p.name}</strong></td><td>${p.sector}</td><td>${p.owner}</td><td><span class="pill ${p.health}">${labels[p.health]}</span></td><td><div class="progress"><i style="width:${p.progress}%"></i></div>${p.progress}%</td><td>${p.date}</td><td>${p.kpi}</td></tr>`).join('')||'<tr><td colspan="7">لا توجد مشاريع مطابقة للفلاتر.</td></tr>';
+ document.getElementById('count').textContent=`عرض ${rows.length} من ${projects.length} مشروعًا`;
+ document.getElementById('kpiProjects').textContent=rows.length;
+ document.getElementById('kpiProgress').textContent=rows.length?Math.round(rows.reduce((s,p)=>s+p.progress,0)/rows.length)+'%':'—';
+}
+[sector,health].forEach(e=>e.addEventListener('change',render));search.addEventListener('input',render);render();
+</script>
+</body></html>

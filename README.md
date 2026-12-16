@@ -62,6 +62,10 @@ Microsoft Project · Power BI · Microsoft Excel · PowerPoint · Google Slides 
 - Arabic — Native
 - English — Intermediate
 
+## PMO dashboard demo
+
+[Explore the Arabic PMO portfolio dashboard](pmo-dashboard/) — an executive work sample using fictional data to demonstrate portfolio health, RAG status, decisions, risks, benefits, and impact indicators.
+
 ## Project case studies
 
 - [Productive Families & Freelancers](case-studies/01-productive-families-freelancers.md) — social-development program targeting 1,200 families.
