@@ -1,34 +1,50 @@
-# Case Study: Productive Families & Freelancers
+# Tajseer: Productive Families & Freelancers
+**تجسير الأسر المنتجة وممارسي العمل الحر**
 
-## Context
-A social-development program delivered in partnership with the **Social Development Bank** to help productive-family businesses and freelancers move toward sustainable enterprises.
+| | |
+|---|---|
+| Partner · الجهة | Social Development Bank · بنك التنمية الاجتماعية |
+| Role · الدور | Project Manager · Arweqah Al-Riyadah · مدير المشروع · أروقة الريادة |
+| Status · الحالة | Ongoing · جارٍ |
 
 ## Challenge
-Beneficiaries need more than isolated training or financing. Recruitment, capability building, business development, access to finance, and impact measurement must work as one coordinated journey, with clear eligibility, progression, and accountability across partners.
+Productive-family activities rarely grow into sustainable businesses when training, business support and finance are offered separately. The program has to run them as one beneficiary journey across several partners.
 
-## My role
-**Project Manager — Arweqah Al-Riyadah**
+## What I did
+- Lead the program end to end: recruitment and assessment, training, business development, financing readiness and impact measurement.
+- Align partner responsibilities, decision rights, progression stages and escalation paths.
+- Track delivery outputs separately from beneficiaries' business and livelihood outcomes.
+- Use beneficiary data to find bottlenecks early and adjust support.
 
-I lead program delivery across recruitment, training, business development, financing pathways, stakeholder coordination, and impact measurement.
+## Result
+Target: 1,200 productive families. The program is in delivery; this is a target, not a final result.
 
-## Delivery approach
-- Define beneficiary segments, eligibility, and progression criteria.
-- Sequence recruitment, assessment, training, business support, and financing readiness.
-- Align partner responsibilities, decision rights, milestones, and escalation routes.
-- Track delivery outputs separately from business and livelihood outcomes.
-- Use beneficiary and performance data to identify bottlenecks and adjust support.
+## What this shows
+Multi-partner program leadership, beneficiary-journey design and outcome measurement in economic empowerment.
 
-## Scale and intended outcomes
-- **Target:** 1,200 productive families.
-- **Intended outcome:** More sustainable family enterprises with stronger business capability and clearer pathways to finance and market participation.
+---
 
-## Governance and measurement focus
-| Area | Management focus |
-|---|---|
-| Beneficiary journey | Eligibility, assessment, completion, progression, dropout reasons |
-| Delivery | Milestones, partner commitments, risks, issues, dependencies |
-| Business outcomes | Enterprise readiness, revenue capability, financing readiness, sustainability |
-| Impact evidence | Baseline, follow-up measures, beneficiary segmentation, data quality |
+<div dir="rtl">
 
-## What this demonstrates
-Program leadership across multiple partners, beneficiary-centered delivery design, social-impact measurement, and the ability to connect operational execution with long-term economic outcomes.
+## التحدي
+تنمو أنشطة الأسر المنتجة ببطء عندما يُقدَّم التدريب والدعم والتمويل بشكل منفصل، لذا يجب أن تعمل كرحلة مستفيد واحدة بين عدة شركاء.
+
+## ما قمت به
+- أقود البرنامج من طرف إلى طرف: الاستقطاب والتقييم، والتدريب، وتطوير الأعمال، والجاهزية للتمويل، وقياس الأثر.
+- أوائم مسؤوليات الشركاء وحقوق القرار ومراحل التقدم ومسارات التصعيد.
+- أتابع المخرجات بمعزل عن النتائج الاقتصادية للمستفيدين.
+- أستخدم بيانات المستفيدين لاكتشاف الاختناقات مبكرًا وتعديل الدعم.
+
+## النتيجة
+المستهدف: 1,200 أسرة منتجة. البرنامج قيد التنفيذ، والرقم مستهدف وليس نتيجة نهائية.
+
+## ما يوضحه
+قيادة برنامج متعدد الشركاء، وتصميم رحلة المستفيد، وقياس النتائج في التمكين الاقتصادي.
+
+</div>
+
+---
+
+[All case studies · كل دراسات الحالة](README.md) · [Portfolio site · الموقع](https://hasanbatahf-cloud.github.io/HasanBatahf-cloud/)
+
+> No confidential partner data, budgets or internal documents are included. · لا تتضمن الدراسة بيانات سرية أو ميزانيات أو وثائق داخلية للجهات.

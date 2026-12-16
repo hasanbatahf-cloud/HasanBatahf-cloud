@@ -1,34 +1,50 @@
-# Case Study: Specialized Training & Employment-Oriented Vocational Rehabilitation
+# Training & Employment-Oriented Vocational Rehabilitation
+**التدريب المختص والتأهيل المهني المنتهي بالتوظيف**
 
-## Context
-A workforce-development program delivered in collaboration with the **Ministry of Human Resources and Social Development** for social-security beneficiaries.
+| | |
+|---|---|
+| Partner · الجهة | Ministry of Human Resources and Social Development · وزارة الموارد البشرية والتنمية الاجتماعية |
+| Role · الدور | Project Manager · Arweqah Al-Riyadah · مدير المشروع · أروقة الريادة |
+| Status · الحالة | Completed · مكتمل |
 
 ## Challenge
-Training alone does not guarantee employment. Beneficiary assessment, vocational pathways, training quality, employer relevance, completion support, and employment follow-up must be managed as an integrated results chain.
+Training alone does not guarantee a job. Assessment, vocational pathways, provider quality, employer relevance and placement follow-up had to work as one results chain, at national scale.
 
-## My role
-**Project Manager — Arweqah Al-Riyadah**
+## What I did
+- Led planning, execution, monitoring and impact measurement end to end.
+- Governed training providers and employment partners against agreed service levels.
+- Tracked enrollment, attendance, completion and placement on a regular cadence.
+- Dealt with dropout and placement barriers early through corrective actions and escalation.
 
-I led planning, execution, monitoring, stakeholder coordination, and impact measurement for the program.
+## Result
+15,000+ beneficiaries trained and 5,500+ employed, against an employment target of 5,000 (more than 10% above target).
 
-## Delivery approach
-- Segment beneficiaries and align training pathways with capability and labor-market needs.
-- Coordinate training providers, program partners, and employment pathways.
-- Monitor enrollment, attendance, completion, competency, and placement progression.
-- Identify dropout and placement barriers early and apply corrective actions.
-- Report delivery performance and beneficiary outcomes to decision-makers.
+## What this shows
+Large-scale beneficiary program delivery, provider governance and outcome measurement in a government partnership.
 
-## Scale and intended outcomes
-- **Target:** 5,000 beneficiaries.
-- **Intended outcome:** Improved employability and movement into sustainable work through specialized training and vocational rehabilitation.
+---
 
-## Governance and measurement focus
-| Stage | Illustrative measures |
-|---|---|
-| Access | Eligible beneficiaries reached, enrollment rate, waiting time |
-| Learning | Attendance, completion, competency achievement, satisfaction |
-| Employment | Interviews, placements, job retention, time to employment |
-| Equity and quality | Segment performance, dropout reasons, provider quality, complaints |
+<div dir="rtl">
 
-## What this demonstrates
-Large-scale beneficiary program management, training-provider governance, outcome measurement, and disciplined delivery in a government-partnered social-development environment.
+## التحدي
+التدريب وحده لا يضمن الوظيفة؛ كان لا بد أن يعمل التقييم والمسارات المهنية وجودة المزودين وملاءمة جهات العمل ومتابعة التوظيف كسلسلة نتائج واحدة وعلى نطاق وطني.
+
+## ما قمت به
+- قدت التخطيط والتنفيذ والمتابعة وقياس الأثر من طرف إلى طرف.
+- حوكمت مزودي التدريب وشركاء التوظيف وفق مستويات خدمة متفق عليها.
+- تابعت الالتحاق والحضور والإكمال والتوظيف بإيقاع دوري.
+- عالجت عوائق التسرب والتوظيف مبكرًا بإجراءات تصحيحية ومسارات تصعيد.
+
+## النتيجة
+تدريب أكثر من 15,000 مستفيد وتوظيف أكثر من 5,500 مقابل مستهدف 5,000 (تجاوز المستهدف بأكثر من 10%).
+
+## ما يوضحه
+إدارة برامج مستفيدين واسعة النطاق، وحوكمة المزودين، وقياس النتائج في شراكة حكومية.
+
+</div>
+
+---
+
+[All case studies · كل دراسات الحالة](README.md) · [Portfolio site · الموقع](https://hasanbatahf-cloud.github.io/HasanBatahf-cloud/)
+
+> No confidential partner data, budgets or internal documents are included. · لا تتضمن الدراسة بيانات سرية أو ميزانيات أو وثائق داخلية للجهات.

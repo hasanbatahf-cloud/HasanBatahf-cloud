@@ -1,34 +1,50 @@
-# Case Study: Health Volunteer Incentives & Recognition System
+# Health Volunteer Incentives & Recognition System
+**منظومة التحفيز والتكريم للتطوع الصحي**
 
-## Context
-A project delivered in collaboration with the **Health Volunteer Center at the Ministry of Health** to strengthen volunteer engagement through sustainable incentives and recognition.
+| | |
+|---|---|
+| Partner · الجهة | Ministry of Health — Health Volunteer Center · وزارة الصحة — مركز التطوع الصحي |
+| Role · الدور | Project Manager · Arweqah Al-Riyadah · مدير المشروع · أروقة الريادة |
+| Status · الحالة | Completed · مكتمل |
 
 ## Challenge
-Volunteer programs need consistent recognition that is fair, motivating, operationally manageable, and capable of improving participation and experience quality at national scale.
+Volunteer programs need recognition that is fair, motivating and workable at national scale without overloading the teams that run it.
 
-## My role
-**Project Manager — Arweqah Al-Riyadah**
+## What I did
+- Led the project and developed sustainable incentive and recognition models.
+- Balanced fairness, cost and ease of operation in the model design.
+- Aligned stakeholders on eligibility, governance and communication.
+- Monitored participation and experience quality and refined the model with evidence.
 
-I led the project and contributed to developing sustainable incentive models designed to increase volunteer engagement and improve the volunteer experience.
+## Result
+Higher volunteer engagement and a better volunteer experience, with direct impact on 500,000+ beneficiaries.
 
-## Delivery approach
-- Understand volunteer segments, motivations, participation patterns, and recognition needs.
-- Design incentive and recognition models that balance fairness, cost, and operational feasibility.
-- Align stakeholders around eligibility, governance, communication, and implementation responsibilities.
-- Monitor participation, engagement, experience quality, and beneficiary impact.
-- Refine the model using feedback and performance evidence.
+## What this shows
+National-scale stakeholder management, incentive-system design and impact-focused governance.
 
-## Scale and reported impact
-- **Reported direct impact:** More than **500,000 beneficiaries**.
-- **Intended outcome:** Stronger volunteer participation, better volunteer experience, and more sustainable recognition practices.
+---
 
-## Governance and measurement focus
-| Area | Management focus |
-|---|---|
-| Participation | Active volunteers, repeat participation, hours, retention |
-| Experience | Satisfaction, recognition timeliness, complaints, perceived fairness |
-| Operations | Eligibility accuracy, processing time, partner compliance |
-| Impact | Beneficiaries reached, service coverage, outcome evidence |
+<div dir="rtl">
 
-## What this demonstrates
-National-scale stakeholder management, incentive-system design, volunteer-experience improvement, and impact-oriented program governance.
+## التحدي
+تحتاج برامج التطوع إلى تكريم عادل ومحفز وقابل للتشغيل على نطاق وطني دون إرهاق الفرق المنفذة.
+
+## ما قمت به
+- قدت المشروع وطورت نماذج تحفيز وتكريم مستدامة.
+- وازنت في تصميم النماذج بين العدالة والتكلفة وسهولة التشغيل.
+- نسقت أصحاب المصلحة على معايير الاستحقاق والحوكمة والتواصل.
+- تابعت المشاركة وجودة التجربة وطورت النموذج بناءً على الأدلة.
+
+## النتيجة
+رفع مشاركة المتطوعين وتحسين تجربتهم، مع أثر مباشر لأكثر من 500,000 مستفيد.
+
+## ما يوضحه
+إدارة أصحاب المصلحة على نطاق وطني، وتصميم أنظمة التحفيز، والحوكمة المركزة على الأثر.
+
+</div>
+
+---
+
+[All case studies · كل دراسات الحالة](README.md) · [Portfolio site · الموقع](https://hasanbatahf-cloud.github.io/HasanBatahf-cloud/)
+
+> No confidential partner data, budgets or internal documents are included. · لا تتضمن الدراسة بيانات سرية أو ميزانيات أو وثائق داخلية للجهات.
