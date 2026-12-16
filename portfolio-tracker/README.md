@@ -3,7 +3,7 @@
 An Arabic, executive-ready portfolio tracker by **Hasan Batahf**, built with clearly labeled fictional data.
 
 ## Workbook structure
-The companion workbook, `PMO-Portfolio-Tracker-Hasan-Batahf.xlsx`, is structured as follows:
+The companion workbook, [`PMO-Portfolio-Tracker-Hasan-Batahf.xlsx`](PMO-Portfolio-Tracker-Hasan-Batahf.xlsx), is structured as follows:
 - Executive dashboard with live formulas and sector summary
 - 12 fictional projects with RAG status, progress, budget, spend, KPI, target and executive note
 - Risk register with probability, impact and exposure score
