@@ -2,7 +2,7 @@
 
 ## Project, Program & PMO Manager — PMP® Certified
 
-Riyadh, Saudi Arabia
+Riyadh, Saudi Arabia · [Professional portfolio website](https://hasanbatahf-cloud.github.io/HasanBatahf-cloud/)
 
 Project management professional with **17+ years of experience** leading strategic, government-partnered, social-impact, technology, and training programs. I specialize in turning strategic objectives into governed delivery plans, measurable outcomes, and sustainable operating models.
 
@@ -66,7 +66,7 @@ Microsoft Project · Power BI · Microsoft Excel · PowerPoint · Google Slides 
 
 [Explore the live Arabic PMO portfolio dashboard](https://hasanbatahf-cloud.github.io/HasanBatahf-cloud/pmo-dashboard/) — an executive work sample using fictional data to demonstrate portfolio health, RAG status, decisions, risks, benefits, and impact indicators.
 
-[Download the Excel portfolio tracker and Power BI guide](portfolio-tracker/) — a formula-driven Arabic workbook covering 12 fictional projects, RAG health, budget and spend, risks, executive decisions, benefits realization, and ready-to-use DAX measures.
+[Explore the Excel portfolio tracker and Power BI guide](portfolio-tracker/) — a formula-driven Arabic workbook covering 12 fictional projects, RAG health, budget and spend, risks, executive decisions, benefits realization, and ready-to-use DAX measures.
 
 [Browse the AI prompt library for PMO](ai-pmo-prompts/) — practical Arabic prompts for planning, governance, executive reporting, risk, change, benefits measurement, meetings, nonprofit programs, and independent quality review.
 
@@ -127,3 +127,13 @@ PMO leadership · Program management · Portfolio governance · Nonprofit sustai
 - قيادة منظومة تحفيز وتكريم التطوع الصحي بأثر مباشر لأكثر من **500,000 مستفيد**.
 - قيادة نظام تسجيل مركزي يخدم أكثر من **30,000 موظف** في الشركة السعودية للكهرباء.
 - تطوير نماذج وتقارير لقياس أثر التدريب والعائد على الاستثمار فيه.
+
+
+### نماذج العمل
+
+- [موقع ملف الأعمال المهني](https://hasanbatahf-cloud.github.io/HasanBatahf-cloud/)
+- [لوحة PMO التجريبية ببيانات افتراضية](https://hasanbatahf-cloud.github.io/HasanBatahf-cloud/pmo-dashboard/)
+- [دراسات حالة المشاريع](case-studies/README.md)
+- [قوالب PMO](pmo-templates/README.md)
+- [دليل متعقب Excel وPower BI](portfolio-tracker/)
+- [مكتبة برومبتات الذكاء الاصطناعي لـ PMO](ai-pmo-prompts/)
