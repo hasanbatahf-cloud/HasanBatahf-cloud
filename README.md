@@ -66,6 +66,8 @@ Microsoft Project · Power BI · Microsoft Excel · PowerPoint · Google Slides 
 
 [Explore the live Arabic PMO portfolio dashboard](https://hasanbatahf-cloud.github.io/HasanBatahf-cloud/pmo-dashboard/) — an executive work sample using fictional data to demonstrate portfolio health, RAG status, decisions, risks, benefits, and impact indicators.
 
+[Download the Excel portfolio tracker and Power BI guide](portfolio-tracker/) — a formula-driven Arabic workbook covering 12 fictional projects, RAG health, budget and spend, risks, executive decisions, benefits realization, and ready-to-use DAX measures.
+
 ## Project case studies
 
 - [Productive Families & Freelancers](case-studies/01-productive-families-freelancers.md) — social-development program targeting 1,200 families.
