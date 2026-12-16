@@ -64,7 +64,7 @@ Microsoft Project · Power BI · Microsoft Excel · PowerPoint · Google Slides 
 
 ## PMO dashboard demo
 
-[Explore the Arabic PMO portfolio dashboard](pmo-dashboard/) — an executive work sample using fictional data to demonstrate portfolio health, RAG status, decisions, risks, benefits, and impact indicators.
+[Explore the live Arabic PMO portfolio dashboard](https://hasanbatahf-cloud.github.io/HasanBatahf-cloud/pmo-dashboard/) — an executive work sample using fictional data to demonstrate portfolio health, RAG status, decisions, risks, benefits, and impact indicators.
 
 ## Project case studies
 
