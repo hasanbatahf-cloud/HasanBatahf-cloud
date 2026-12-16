@@ -62,6 +62,16 @@ Microsoft Project · Power BI · Microsoft Excel · PowerPoint · Google Slides 
 - Arabic — Native
 - English — Intermediate
 
+## Project case studies
+
+- [Productive Families & Freelancers](case-studies/01-productive-families-freelancers.md) — social-development program targeting 1,200 families.
+- [Corporate Social Investment in Nonprofits](case-studies/02-nonprofit-social-investment.md) — nonprofit sustainability and social-investment capability.
+- [Vocational Rehabilitation & Employment](case-studies/03-vocational-rehabilitation-employment.md) — workforce program targeting 5,000 beneficiaries.
+- [Health Volunteer Incentives & Recognition](case-studies/04-health-volunteer-system.md) — national volunteer-engagement system with impact for 500,000+ beneficiaries.
+- [Central Registration & Training ROI](case-studies/05-central-registration-training-roi.md) — enterprise system serving 30,000+ employees and training-investment measurement.
+
+[Browse all project case studies](case-studies/README.md)
+
 ## PMO templates
 
 Practical templates I use to support governed, outcome-focused delivery:
