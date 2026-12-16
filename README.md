@@ -62,6 +62,20 @@ Microsoft Project · Power BI · Microsoft Excel · PowerPoint · Google Slides 
 - Arabic — Native
 - English — Intermediate
 
+## PMO templates
+
+Practical templates I use to support governed, outcome-focused delivery:
+
+- [Project Charter](pmo-templates/01-project-charter.md)
+- [RAID Log](pmo-templates/02-raid-log.md)
+- [Executive Status Report](pmo-templates/03-executive-status-report.md)
+- [Stakeholder Register & Engagement Plan](pmo-templates/04-stakeholder-register.md)
+- [Benefits & Impact Measurement Plan](pmo-templates/05-benefits-impact-plan.md)
+- [Change Request](pmo-templates/06-change-request.md)
+- [Lessons Learned](pmo-templates/07-lessons-learned.md)
+
+[Browse the complete PMO template library](pmo-templates/README.md)
+
 ## Areas of interest
 
 PMO leadership · Program management · Portfolio governance · Nonprofit sustainability · Social impact · Consulting delivery · Workforce development · Performance measurement
