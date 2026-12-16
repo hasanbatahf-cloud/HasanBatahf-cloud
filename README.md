@@ -68,6 +68,8 @@ Microsoft Project · Power BI · Microsoft Excel · PowerPoint · Google Slides 
 
 [Download the Excel portfolio tracker and Power BI guide](portfolio-tracker/) — a formula-driven Arabic workbook covering 12 fictional projects, RAG health, budget and spend, risks, executive decisions, benefits realization, and ready-to-use DAX measures.
 
+[Browse the AI prompt library for PMO](ai-pmo-prompts/) — practical Arabic prompts for planning, governance, executive reporting, risk, change, benefits measurement, meetings, nonprofit programs, and independent quality review.
+
 ## Project case studies
 
 - [Productive Families & Freelancers](case-studies/01-productive-families-freelancers.md) — social-development program targeting 1,200 families.
