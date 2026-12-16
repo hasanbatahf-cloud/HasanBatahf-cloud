@@ -28,12 +28,12 @@ Project management professional with **17+ years of experience** leading strateg
 
 ## Professional journey
 
-### Project Manager — Arweqah Al-Riyadah
+### Senior Project Manager — Arweqah Al-Riyadah
 **May 2023 – Present | Riyadh**
 
 Leading government-partnered and social-impact programs across productive families, nonprofit sustainability, vocational rehabilitation, health volunteering, and developmental products.
 
-### Communications & PR Expert — Airport App Company
+### Communications & PR Expert — Almatar App Company
 **March 2022 – April 2023 | Jeddah**
 
 Developed strategic partnerships, negotiated service-provider contracts, and used digital marketing and market analysis to support growth.
